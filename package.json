@@ -1,6 +1,6 @@
 {
   "name": "fuzzy-icon",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Find similar icons in an existing icon set",
   "type": "module",
   "main": "./dist/index.js",
