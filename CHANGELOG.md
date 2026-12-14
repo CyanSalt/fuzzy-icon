@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.1](https://github.com/CyanSalt/fuzzy-icon/compare/v0.1.0...v0.1.1) (2026-12-14)
+
+### Bug Fixes
+
+* pass registry config ([384791d](https://github.com/CyanSalt/fuzzy-icon/commit/384791dace2770434c2ea374733cad0c9b9fe5d5))
+
 ## 0.1.0 (2026-12-14)
 
 ### Features
