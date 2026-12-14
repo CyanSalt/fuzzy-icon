@@ -156,6 +156,9 @@ const command = define({
       console.log(table(matches.map(({ id, score }) => [id, score.toFixed(4)]), { align: ['l', 'r'] }))
     }
   },
+  rendering: {
+    header: null,
+  },
 })
 
 await cli(process.argv.slice(2), command, {
