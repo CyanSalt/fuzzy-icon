@@ -1,6 +1,7 @@
 # fuzzy-icon
 
 [![npm](https://img.shields.io/npm/v/fuzzy-icon.svg)](https://www.npmjs.com/package/fuzzy-icon)
+[![AI Declaration: pair](https://img.shields.io/badge/䷼%20AI--DECLARATION-pair-ffedd5?labelColor=ffedd5)](./AI-DECLARATION.md)
 
 Find similar icons in an existing icon set.
 
