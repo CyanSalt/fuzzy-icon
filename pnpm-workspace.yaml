@@ -1,0 +1,6 @@
+allowBuilds:
+  skia-canvas: false
+  unrs-resolver: true
+
+minimumReleaseAgeExclude:
+  - extract-svg-icons

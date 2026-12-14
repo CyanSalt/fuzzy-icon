@@ -1,0 +1,84 @@
+{
+  "name": "fuzzy-icon",
+  "version": "0.0.0",
+  "description": "Find similar icons in an existing icon set",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "fuzzy-icon": "./dist/cli.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "lint": "eslint --fix './**/*.{js,ts}'",
+    "lint:ci": "eslint --max-warnings 0 './**/*.{js,ts}'",
+    "prepack": "tsdown",
+    "release": "release-it"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CyanSalt/fuzzy-icon.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CyanSalt/fuzzy-icon/issues"
+  },
+  "homepage": "https://github.com/CyanSalt/fuzzy-icon#readme",
+  "keywords": [
+    "icon",
+    "similarity",
+    "search"
+  ],
+  "author": "CyanSalt",
+  "license": "ISC",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "^24.15.0",
+      "onFail": "error"
+    },
+    "packageManager": [
+      {
+        "name": "pnpm",
+        "version": "^11.0.0",
+        "onFail": "ignore"
+      },
+      {
+        "name": "npm",
+        "onFail": "ignore"
+      }
+    ]
+  },
+  "dependencies": {
+    "content-type": "^3.1.1",
+    "extract-svg-icons": "^0.1.0",
+    "file-type": "^22.3.0",
+    "gunshi": "0.37.3",
+    "image-js": "^1.7.1",
+    "pacote": "^21.5.3",
+    "sketch-svg-match": "^0.1.1",
+    "text-table": "^0.2.0",
+    "validate-npm-package-name": "^7.0.2"
+  },
+  "devDependencies": {
+    "@cyansalt/eslint-config": "^4.6.0",
+    "@cyansalt/tsconfig": "^3.0.2",
+    "@release-it/conventional-changelog": "^12.0.2",
+    "@types/node": "^24.19.4",
+    "@types/pacote": "^11.1.8",
+    "@types/text-table": "^0.2.5",
+    "@types/validate-npm-package-name": "^4.0.2",
+    "eslint": "^10.16.0",
+    "release-it": "^21.2.0",
+    "tsdown": "^0.23.9",
+    "typescript": "^6.0.3"
+  }
+}
