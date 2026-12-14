@@ -98,7 +98,9 @@ async function loadIcons(source: string, inputType?: InputType): Promise<IndexSo
   }
   await using resolved = localPackage
   if (resolved.path !== source) {
-    await pacote.extract(source, resolved.path)
+    await pacote.extract(source, resolved.path, {
+      registry: process.env.npm_config_registry ?? process.env.NPM_CONFIG_REGISTRY,
+    })
   }
   return await loadIconsFromDirectory(resolved.path, inputType)
 }
